@@ -1,0 +1,26 @@
+import turtle as t
+
+def s ():
+    t.setheading(0)
+    t.forward(100)   
+    
+def m ():
+    t.setheading(90)
+    t.forward(100)
+    
+def v ():
+    t.setheading(180)
+    t.forward(100)
+    
+def h ():
+    t.setheading(270)
+    t.forward(100)
+    
+t.listen()
+t.onkey(s,"S")
+
+t.onkey(m,"M")
+t.onkey(v,"V")
+
+t.onkey(h,"H")
+t.mainloop()
